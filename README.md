@@ -5,7 +5,7 @@
 > **Relevant repositories**:
 > 
 > - **Ideation & Planning**: <br> [`warriorsofnoobia`/`dbx-agentic-ai-project--ideation`, **github.com**](https://github.com/warriorsofnoobia/dbx-agentic-ai-project--ideation)
-> - **Warehouse Simulation Package**: <br> [`warriorsofnoobia`/`dbx-agentic-ai-project--warehouse-sim-package`, **github.com**](https://github.com/warriorsofnoobia/dbx-agentic-ai-project--warehouse-sim-package)
+> - **Warehouse Simulation**: <br> [`warriorsofnoobia`/`dbx-agentic-ai-project--warehouse-sim`, **github.com**](https://github.com/warriorsofnoobia/dbx-agentic-ai-project--warehouse-sim)
 
 ---
 
